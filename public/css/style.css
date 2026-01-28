@@ -1,0 +1,151 @@
+/* Global Styles */
+a {
+  text-decoration: none; /* Remove underline for all links */
+}
+
+a:hover,
+a:active {
+  text-decoration: none; /* Remove underline on hover and active state */
+}
+
+/* Fade-in Animation for Body */
+body {
+  animation: 1.5s ease-out FadeIn 1;
+  background-color:#000;
+}
+
+@keyframes FadeIn {
+  0% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Hover Color Styles */
+.hover-color {
+  /* Card base styles for different colors */
+}
+
+.hover-color #card-color-b {
+  background-color: #fff;
+  color: #1794c2;
+  border: 2px solid #1794c2;
+}
+
+.hover-color #card-color-b:hover {
+  background-color: #1794c2;
+  color: #fff;
+  border: 2px solid #1794c2;
+}
+
+.hover-color #card-color-g {
+  background-color: #fff;
+  color: #20b06d;
+  border: 2px solid #20b06d;
+}
+
+.hover-color #card-color-g:hover {
+  background-color: #20b06d;
+  color: #fff;
+  border: 2px solid #20b06d;
+}
+
+.hover-color #card-color-o {
+  background-color: #fff;
+  color: #d67113;
+  border: 2px solid #d67113;
+}
+
+.hover-color #card-color-o:hover {
+  background-color: #d67113;
+  color: #fff;
+  border: 2px solid #d67113;
+}
+
+.hover-color #card-color-r {
+  background-color: #fff;
+  color: #e63629;
+  border: 2px solid #e63629;
+}
+
+.hover-color #card-color-r:hover {
+  background-color: #e63629;
+  color: #fff;
+  border: 2px solid #e63629;
+}
+
+/* Blink Animation */
+.blink {
+  animation: blink-animation 4s steps(5, start) infinite;
+  -webkit-animation: blink-animation 3s steps(5, start) infinite;
+}
+
+@keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+@-webkit-keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* Delay Animation */
+.delay {
+  animation: delay 2s ease;
+}
+
+@keyframes delay {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Button Styles */
+.button {
+  width: calc(100% - 4px);
+  position: relative;
+  margin-bottom: 20px;
+  text-align: center;
+  background-color: #f8f8f8;
+  border: 2px solid #eaeaea;
+  border-radius: 6px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  max-width: 500px;
+  min-height: 65px !important;
+}
+
+/* Submit Button Styles */
+#submitButton {
+  width: 80%;
+  margin: auto;
+  padding: 10px;
+  position: relative;
+  text-align: center;
+  border: 2px solid black;
+  border-radius: 3px;
+  max-width: 276px;
+  min-width: 176px;
+  background-color: #f8f8f8;
+  border: 2px solid #eaeaea;
+  margin-bottom: 24px;
+  min-height: 30px !important;
+  opacity: 1;
+  float: left;
+  cursor: pointer !important;
+  display: none;
+}
+
+/* Break Element */
+.break {
+  height: 1px;
+  width: 100%;
+}

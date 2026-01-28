@@ -1,0 +1,40 @@
+.header-container-content-view {
+	width:100%;
+	height:40px;
+	border:0px solid #333;
+	position:fixed;
+	top:0;
+	left:0;
+	right:0;
+	background-color:#5898a3;
+	z-index:1;
+}
+.header-container-content-view-user {
+	font-size:18px;
+	border:0px solid #333;
+	display:flex;
+	align-items:center;
+	margin-top:8px;
+	text-transform:uppercase;
+	color:#FFF;
+}
+.header-container-content-view-drop {
+	font-size:18px;
+	display:flex;
+	border:0px solid #333;
+	align-items:center;
+	float:right;
+	margin-top:3px;
+	color:#FFF;
+}
+.user-profile-photo {
+	width:25px;
+	position:relative;
+	top:-1px;
+}
+.menu-dropdown-photo {
+	width:20px;
+	position:relative;
+	top:2px;
+	height:25px;
+}
